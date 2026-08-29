@@ -1,52 +1,61 @@
-# CodeAlpha Web Scraping
+# CodeAlpha Task 2 — Exploratory Data Analysis (EDA)
 
 ## Project
-Web Scraping and Dataset Creation using Python, Requests, BeautifulSoup and Pandas.
+Exploratory Data Analysis of the book dataset created in Task 1.
 
 ## Objective
-Extract book title, price, availability and rating from the public Books to Scrape practice website and save the information as a CSV dataset.
+Ask meaningful questions, inspect the dataset structure, identify patterns and anomalies, test simple assumptions using descriptive statistics and visualizations, and identify data-quality issues.
 
-## Website
-https://books.toscrape.com/
+## Dataset
+The analysis uses `books_scraped_dataset.csv` from Task 1.
 
-The website is a demo website created for web-scraping practice. It currently lists 1000 results across 50 pages.
+## Questions Asked
+1. How many books are in the dataset?
+2. What are the data types of the variables?
+3. Are there missing or duplicate records?
+4. What are the average and median book prices?
+5. How are book ratings distributed?
+6. Which books are the most expensive?
+7. Are there potential price outliers?
+8. Is there an apparent relationship between rating and price?
 
-## Technologies
-- Python
-- Requests
-- BeautifulSoup
-- Pandas
-- CSV
+## Analysis Performed
+- Dataset shape and data types
+- Missing-value check
+- Duplicate check
+- Price conversion from text to numeric
+- Rating conversion from words to numbers
+- Descriptive statistics
+- IQR-based potential outlier detection
+- Price distribution histogram
+- Rating distribution bar chart
+- Price-versus-rating scatter plot
+
+## Current Dataset Results
+- Records analyzed: 20
+- Total missing cells: 0
+- Duplicate rows: 0
+- Mean price: £38.05
+- Median price: £41.38
+- Minimum price: £13.99
+- Maximum price: £57.25
+- Mean rating: 2.85/5
 
 ## How to Run
 
-1. Install Python.
-2. Open a terminal in this project folder.
-3. Install dependencies:
-
 ```bash
-pip install requests beautifulsoup4 pandas
+pip install pandas matplotlib
+python eda_analysis.py
 ```
 
-4. Run:
+The script generates:
+- `eda_cleaned_dataset.csv`
+- `price_distribution.png`
+- `rating_distribution.png`
+- `price_vs_rating.png`
 
-```bash
-python web_scraping_task1.py
-```
+## Important
+The EDA uses the dataset generated from Task 1. If the Task 1 scraper is rerun and the dataset changes, rerun this EDA so the findings correspond to the new data.
 
-The script follows the website's Next-page links and creates `books_scraped_dataset.csv`.
-
-## Included Dataset
-
-`books_scraped_dataset.csv` contains a genuine first-page snapshot captured on 23 August 2026 from the live Books to Scrape website. The Python program is designed to scrape all available pages when executed.
-
-## Files
-- `web_scraping_task1.py` - complete scraper
-- `books_scraped_dataset.csv` - collected first-page snapshot
-- `Task_1_Web_Scraping_Report.pdf` - project report
-
-## Result
-The scraper extracts structured book information from HTML and converts it into a CSV dataset suitable for further analysis.
-
-## Responsible Scraping
-This project uses a website explicitly intended for web-scraping practice and includes a small delay between page requests.
+## Conclusion
+The project demonstrates the complete EDA workflow: asking questions, inspecting structure, cleaning variables, calculating statistics, visualizing distributions/relationships, and checking for possible anomalies.
