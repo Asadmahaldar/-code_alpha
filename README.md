@@ -1,61 +1,38 @@
-# CodeAlpha Task 2 — Exploratory Data Analysis (EDA)
+# CodeAlpha Task 3 — Data Visualization
 
 ## Project
-Exploratory Data Analysis of the book dataset created in Task 1.
+Data Visualization of the Books dataset using Python and Matplotlib.
 
 ## Objective
-Ask meaningful questions, inspect the dataset structure, identify patterns and anomalies, test simple assumptions using descriptive statistics and visualizations, and identify data-quality issues.
+Transform raw book data into clear visual formats, identify useful patterns, and communicate insights that can support simple decision-making.
 
 ## Dataset
-The analysis uses `books_scraped_dataset.csv` from Task 1.
+The project uses the book dataset generated in CodeAlpha Task 1.
 
-## Questions Asked
-1. How many books are in the dataset?
-2. What are the data types of the variables?
-3. Are there missing or duplicate records?
-4. What are the average and median book prices?
-5. How are book ratings distributed?
-6. Which books are the most expensive?
-7. Are there potential price outliers?
-8. Is there an apparent relationship between rating and price?
+Current records visualized: 20
 
-## Analysis Performed
-- Dataset shape and data types
-- Missing-value check
-- Duplicate check
-- Price conversion from text to numeric
-- Rating conversion from words to numbers
-- Descriptive statistics
-- IQR-based potential outlier detection
-- Price distribution histogram
-- Rating distribution bar chart
-- Price-versus-rating scatter plot
+## Visualizations
+1. **Price Distribution** — shows how book prices are distributed.
+2. **Rating Distribution** — compares the number of books at each rating level.
+3. **Price vs Rating** — explores whether price appears related to rating.
+4. **Top 10 Most Expensive Books** — identifies the highest-priced books.
 
-## Current Dataset Results
-- Records analyzed: 20
-- Total missing cells: 0
-- Duplicate rows: 0
-- Mean price: £38.05
-- Median price: £41.38
-- Minimum price: £13.99
-- Maximum price: £57.25
-- Mean rating: 2.85/5
+## Tools
+- Python
+- Pandas
+- Matplotlib
 
 ## How to Run
 
 ```bash
 pip install pandas matplotlib
-python eda_analysis.py
+python data_visualization.py
 ```
 
-The script generates:
-- `eda_cleaned_dataset.csv`
-- `price_distribution.png`
-- `rating_distribution.png`
-- `price_vs_rating.png`
+The script creates four PNG charts and an analysis-ready CSV file.
+
+## Data Story
+The charts provide four complementary views: overall price distribution, rating frequency, the relationship between price and rating, and the highest-priced books. Together they make the raw dataset easier to understand and communicate.
 
 ## Important
-The EDA uses the dataset generated from Task 1. If the Task 1 scraper is rerun and the dataset changes, rerun this EDA so the findings correspond to the new data.
-
-## Conclusion
-The project demonstrates the complete EDA workflow: asking questions, inspecting structure, cleaning variables, calculating statistics, visualizing distributions/relationships, and checking for possible anomalies.
+If the Task 1 dataset is updated by rerunning the web scraper, rerun this project so the visualizations correspond to the latest dataset.
